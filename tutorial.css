@@ -60,3 +60,4 @@
 .sm-tutorial[data-platform=android] .tutorial-side-button-right{height:34px;top:140px;background:#a3a6ac}
 .sm-tutorial[data-platform=android] .tutorial-side-button-right:before{content:'';position:absolute;top:-65px;left:0;height:48px;width:3px;border-radius:2px;background:#a3a6ac}
 .sm-tutorial[data-platform=android] .tutorial-gesture-bar span{width:62px;height:3px}
+

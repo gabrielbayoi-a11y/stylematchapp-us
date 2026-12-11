@@ -33,7 +33,7 @@
     const salon = role === 'salon', roleName = salon ? 'Salon' : 'Stylist';
     if (step === 0) return {
       title: 'Open StyleMatch', copy: `Try the ${names[platform]} demo. Tap Create account to explore registration, or Sign in to try a returning-user session.`,
-      tip: platform === 'ios' ? 'For a real iOS beta build, use your TestFlight invitation. The demo below needs no installation.' : platform === 'android' ? 'Android beta access may require an invited Google account. This demo is open to everyone.' : 'The real web app opens at app.stylematchapp.us. Here, every action stays inside the demo.',
+      tip: platform === 'ios' ? 'Download StyleMatch GA from the App Store, then open the app. The interactive demo below needs no installation.' : platform === 'android' ? 'Android beta access may require an invited Google account. This demo is open to everyone.' : 'The real web app opens at app.stylematchapp.us. Here, every action stays inside the demo.',
       body: '<h4 class="tutorial-demo-title">Welcome to StyleMatch GA</h4><p class="tutorial-demo-copy">Connect. Work. Grow.</p>' + card('<strong>Practice with sample data</strong><p>Tap the purple buttons. No registration or payment is made.</p>') + button('Create account', 'register') + button('Sign in', 'signin', true),
     };
     if (step === 1 && authMode === 'signin') return {
@@ -147,8 +147,10 @@
     $('[data-action="previous"]').disabled = step===0;
     $('[data-action="next"]').disabled = step===6;
     $('#tutorial-progress').style.width = `${(step+1)/7*100}%`;
-    $('#tutorial-platform-note').textContent = platform==='ios' ? 'iOS beta: use your TestFlight invitation. You can also open the real web app below.' : platform==='android' ? 'Android beta access may require the Google account invited to the test.' : 'The real web app works in your browser on desktop or mobile.';
+    $('#tutorial-platform-note').textContent = platform==='ios' ? 'StyleMatch GA is available on the App Store. Choose Open the App Store below to download it.' : platform==='android' ? 'Android beta access may require the Google account invited to the test.' : 'The real web app works in your browser on desktop or mobile.';
     $('#tutorial-android-link').hidden = platform!=='android';
+    const iosLink = $('#tutorial-ios-link');
+    if (iosLink) iosLink.hidden = platform!=='ios';
     setPlaying(playing);
   }
   root.addEventListener('click', event=>{
@@ -173,3 +175,4 @@
   $('#tutorial-interactive').hidden=false;
   render();
 })();
+
