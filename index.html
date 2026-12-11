@@ -18,15 +18,63 @@ footer{padding:34px 0 44px;color:var(--muted);font-size:14px}.footer{display:fle
 .app-access{margin-top:18px;padding:12px 14px;border:1px solid var(--line);background:rgba(255,255,255,.72);border-radius:18px;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}.app-access-label{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:3px}.access-chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:750;background:#fff;transition:.18s ease}.access-chip:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(91,52,62,.08)}.access-chip.web{background:var(--dark);border-color:var(--dark);color:#fff}.access-chip.mobile{color:var(--dark)}.access-chip.pending{opacity:.55;cursor:not-allowed;background:var(--soft)}
 @media(max-width:800px){.navlinks>a:not(.btn){display:none}.hero{grid-template-columns:1fr;padding:48px 0 60px;gap:36px}.grid3,.roles{grid-template-columns:1fr}.cta,.footer{flex-direction:column;align-items:flex-start}.cta{padding:32px}h1{font-size:47px}}
 </style>
+<link rel="stylesheet" href="/tutorial.css">
+<script src="/tutorial.js" defer></script>
 </head>
 <body>
-<header class="wrap"><nav><a class="brand" href="/"><span class="mark">S</span>StyleMatch GA</a><div class="navlinks"><a href="#how">How it works</a><a href="#for-you">For you</a><a class="btn primary" href="https://app.stylematchapp.us/">Open app</a></div></nav></header>
+<header class="wrap"><nav><a class="brand" href="/"><span class="mark">S</span>StyleMatch GA</a><div class="navlinks"><a href="#how">How it works</a><a href="#tutorial">Tutorial</a><a href="#for-you">For you</a><a class="btn primary" href="https://app.stylematchapp.us/">Open app</a></div></nav></header>
 <main>
 <div class="wrap hero">
-<div><span class="eyebrow">Built for Georgia's beauty community</span><h1>Where salons and <span>beauty talent</span> connect.</h1><p class="lead">StyleMatch GA helps salons find beauty professionals for missions and staffing needs, while stylists discover opportunities, apply and manage their bookings in one place.</p><div class="actions"><a class="btn primary" href="https://app.stylematchapp.us/">Open StyleMatch GA</a><a class="btn secondary" href="#how">See how it works</a></div><p class="micro">Use StyleMatch GA on the web. Mobile availability may vary during beta testing.</p></div>
+<div><span class="eyebrow">Built for Georgia's beauty community</span><h1>Where salons and <span>beauty talent</span> connect.</h1><p class="lead">StyleMatch GA helps salons find beauty professionals for missions and staffing needs, while stylists discover opportunities, apply and manage their bookings in one place.</p><div class="actions"><a class="btn primary" href="https://app.stylematchapp.us/">Open StyleMatch GA</a><a class="btn secondary" href="#tutorial">Watch the tutorial</a></div><p class="micro">Use StyleMatch GA on the web. Mobile availability may vary during beta testing.</p></div>
 <div class="preview"><div class="preview-head"><div><strong>Opportunities near you</strong><br><small>StyleMatch GA</small></div><div class="avatar">GA</div></div><div class="job"><div class="jobtop"><strong>Salon mission</strong><span class="tag">Available</span></div><p>Connect with a local salon, review the mission details and apply.</p></div><div class="job"><div class="jobtop"><strong>Staffing support</strong><span class="tag">Georgia</span></div><p>Half-day and full-day staffing opportunities for beauty professionals.</p></div><div class="job"><div class="jobtop"><strong>Manage bookings</strong><span class="tag">Simple</span></div><p>Keep applications, bookings and mission history organized.</p></div></div>
 </div>
 <section id="how"><div class="wrap"><div class="section-head"><h2>A simpler way to make the right connection.</h2><p>From an open mission to a confirmed booking, StyleMatch GA keeps the workflow clear for both sides.</p></div><div class="grid3"><article class="feature"><div class="num">1</div><h3>Create or discover</h3><p>Salons publish opportunities. Beauty professionals discover missions that fit their availability and skills.</p></article><article class="feature"><div class="num">2</div><h3>Apply and connect</h3><p>Stylists apply through StyleMatch GA and salons review applicants before making a decision.</p></article><article class="feature"><div class="num">3</div><h3>Manage the mission</h3><p>Bookings, mission details, notifications and history remain accessible from one workspace.</p></article></div></div></section>
+<section class="sm-tutorial" id="tutorial" data-platform="ios" data-playing="false" aria-labelledby="tutorial-heading">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Try it step by step</span><h2 id="tutorial-heading" style="margin-top:16px">Learn by using the demo.</h2><p>Choose your device and profile, then tap the buttons inside the demo. Each action reveals the next step. You stay in control.</p></div>
+    <div id="tutorial-interactive" hidden>
+      <div class="tutorial-platforms" role="group" aria-label="Choose your platform">
+        <button type="button" class="tutorial-platform" data-platform-choice="ios" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></svg><span><strong>iOS</strong><small>iPhone 17 Pro Max</small></span></button>
+        <button type="button" class="tutorial-platform" data-platform-choice="android" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m8 4-2-2m10 2 2-2M5 12h14V9a7 7 0 0 0-14 0v8h14v-5M8 17v5m8-5v5M2 10v6m20-6v6"/><path d="M8 8h1m6 0h1"/></svg><span><strong>Android</strong><small>Galaxy S22</small></span></button>
+        <button type="button" class="tutorial-platform" data-platform-choice="web" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 22h8m-4-5v5"/></svg><span><strong>Web</strong><small>Desktop PC</small></span></button>
+      </div>
+      <div class="tutorial-role-picker" role="group" aria-label="Choose your profile"><span>I am a</span><button type="button" class="tutorial-role" data-role-choice="stylist" aria-pressed="true">Stylist</button><button type="button" class="tutorial-role" data-role-choice="salon" aria-pressed="false">Salon owner</button></div>
+      <div class="tutorial-layout">
+        <div class="tutorial-summary">
+          <div aria-live="polite" aria-atomic="true"><div class="tutorial-step-count" id="tutorial-counter">Step 1 of 7</div><h3 id="tutorial-title"></h3><p class="tutorial-description" id="tutorial-description"></p></div>
+          <p class="tutorial-tip" id="tutorial-tip"></p>
+          <ol class="tutorial-chapters" id="tutorial-chapters" aria-label="Tutorial chapters"></ol>
+        </div>
+        <div>
+          <div class="tutorial-stage">
+            <span class="tutorial-illustration-label">Interactive demo · Tap the app buttons</span>
+            <div class="tutorial-hardware">
+            <span class="tutorial-side-button tutorial-side-button-left" aria-hidden="true"></span><span class="tutorial-side-button tutorial-side-button-right" aria-hidden="true"></span>
+            <div class="tutorial-device" role="group" aria-label="Interactive StyleMatch demo with sample data">
+              <div class="tutorial-device-top"><span>9:41</span><span class="tutorial-mobile-dot"></span><span>••• ▰</span></div>
+              <div class="tutorial-browser-bar"><i></i><i></i><i></i><span>app.stylematchapp.us</span></div>
+              <div class="tutorial-screen" id="tutorial-screen"></div>
+              <div class="tutorial-demo-nav"><span>Home</span><span>Jobs</span><span>Applied</span><span>Activity</span><span>Profile</span></div>
+              <div class="tutorial-gesture-bar" aria-hidden="true"><span></span></div>
+            </div>
+            <div class="tutorial-pc-stand" aria-hidden="true"></div>
+            </div>
+            <p class="tutorial-device-caption" id="tutorial-device-caption">iPhone 17 Pro Max · Interactive demo</p>
+            <p class="tutorial-stage-note">Tap the highlighted action to continue. Fields use sample choices only. This demo creates no real account, email or booking.</p>
+            <div class="tutorial-controls" role="group" aria-label="Tutorial playback">
+              <button type="button" data-action="previous" aria-label="Previous step">←</button>
+              <button type="button" class="tutorial-play" data-action="play" aria-pressed="false">Play tutorial</button>
+              <button type="button" data-action="next" aria-label="Next step">→</button>
+            </div>
+            <div class="tutorial-progress" aria-hidden="true"><span id="tutorial-progress"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tutorial-access"><a class="btn primary" href="https://app.stylematchapp.us/">Try the web app →</a><a id="tutorial-android-link" class="btn secondary" href="https://play.google.com/store/apps/details?id=com.stylematchga.app" target="_blank" rel="noopener" hidden>Open Google Play ↗</a><span class="tutorial-platform-note" id="tutorial-platform-note"></span></div>
+    </div>
+    <details class="tutorial-static-help"><summary>Prefer a text guide? Read the main steps</summary><ol><li>Open StyleMatch GA on your iOS or Android device, or visit <a href="https://app.stylematchapp.us/">the web app</a>. Beta versions may require an invitation.</li><li>Create your account, review the required documents and complete email verification when requested.</li><li>Complete your Stylist or Salon profile and save your information.</li><li>Stylists: search Jobs and apply. Salons: use Post to publish a mission, then review applicants.</li><li>After a Salon confirms an applicant, find the booking in Activity and review the mission details.</li><li>To use both roles with the same account, open Profile and choose Switch to Salon or Switch to Stylist. Add the second profile if needed.</li></ol></details>
+  </div>
+</section>
 <section id="for-you"><div class="wrap"><div class="section-head"><h2>One platform. Two sides of the beauty industry.</h2></div><div class="roles"><article class="role"><span class="eyebrow">For salons</span><h3>Find support when you need it.</h3><p>Organize staffing needs without losing visibility over your missions.</p><ul><li>Post salon missions</li><li>Review applicants</li><li>Manage bookings and history</li><li>Connect with beauty professionals</li></ul></article><article class="role alt"><span class="eyebrow">For stylists</span><h3>Turn availability into opportunity.</h3><p>Build your profile, discover salon needs and keep your opportunities organized.</p><ul><li>Discover available missions</li><li>Apply directly</li><li>Manage bookings</li><li>Maintain your professional profile and history</li></ul></article></div></div></section>
 <section><div class="wrap"><div class="cta"><div><h2>Ready to open StyleMatch GA?</h2><p>Access the web application to create your account, complete your profile and start using StyleMatch GA.</p></div><a class="btn" href="https://app.stylematchapp.us/">Open StyleMatch GA →</a></div></div></section>
 </main>
