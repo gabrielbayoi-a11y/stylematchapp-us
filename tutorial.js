@@ -103,12 +103,20 @@
   function go(next) { step = Math.max(0,Math.min(6,next)); phase = ''; render(); }
   function schedule() {
     clearTimeout(timer);
+    // Leave time to read each screen, then show the simulated tap.
     if (playing && !document.hidden) timer = setTimeout(() => {
       const primary = $('#tutorial-screen .tutorial-highlight');
       if (step === 6 && switched) { setPlaying(false); return; }
-      if (step === 1 && phase === 'verify') selectedFields['Verification code'] = 1;
-      if (primary) act(primary.dataset.demoAction); else setPlaying(false);
-    },8500);
+      if (!primary) { setPlaying(false); return; }
+      const advance = () => {
+        if (!playing || document.hidden) return;
+        if (step === 1 && phase === 'verify') selectedFields['Verification code'] = 1;
+        act(primary.dataset.demoAction);
+      };
+      if (motion.matches || typeof primary.animate !== 'function') { advance(); return; }
+      primary.animate([{ transform: 'scale(1)' }, { transform: 'scale(.96)' }, { transform: 'scale(1)' }], { duration: 180 });
+      timer = setTimeout(advance, 180);
+    }, 6500);
   }
   function setPlaying(value) {
     playing = value; root.dataset.playing = String(value);
